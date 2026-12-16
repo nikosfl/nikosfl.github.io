@@ -25,7 +25,7 @@ bigimg:
  - "/img/IMG_1082.JPG": Acadia National Park, Maine, USA
  - "/img/IMG_9874.JPG": Washington DC, USA
  - "/img/IMG_5760.jpg": Vancouver, Canada
- - "/img/IMG_2612.PNG": Banff National Park, Canada
+ - "/img/IMG_1299.jpg": Jasper National Park, Canada
 ---
 
 <!--
