@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Hello, world!
-subtitle: I 'm Nikos. Welcome to my universe.
+subtitle: I'm Nikos. Welcome to my universe.
 use-site-title: true
 ---
 
