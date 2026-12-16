@@ -6,9 +6,9 @@ use-site-title: true
 ---
 
 <!-- ## Who I am -->
-I am a machine learning researcher working at Apple on acoustic modeling for [automatic speech recognition](https://nikosfl.github.io/research/asr_adaptation).
+I am a speech and machine learning researcher. Most recently, I worked at Apple on [automatic speech recognition](https://nikosfl.github.io/research/asr_adaptation), focusing on confidence, personalization, and multi-talker interactions. Right now, I am taking a break, spending quality time with loved ones, traveling, and figuring out what's next. 
 
-I obtained my PhD in Electrical Engineering from the University of Southern California, where I was working at the [Signal Analysis and Interpretation Laboratory](https://sail.usc.edu), supervised by [Professor Shrikanth Narayanan](https://sail.usc.edu/people/shri.php). Among other projects, as a graduate student I worked extensively on [speaker role recognition](https://nikosfl.github.io/research/srr) and on [behavioral coding](https://nikosfl.github.io/research/behavioral_coding) for psychoterapy. 
+I obtained my PhD in Electrical Engineering from the University of Southern California, where I was a member of the [Signal Analysis and Interpretation Laboratory](https://sail.usc.edu), supervised by [Professor Shrikanth Narayanan](https://sail.usc.edu/people/shri.php). Among other projects, as a graduate student I worked extensively on [speaker role recognition](https://nikosfl.github.io/research/srr) and on [behavioral coding](https://nikosfl.github.io/research/behavioral_coding) for psychotherapy. 
 Prior to joining USC, I obtained my Diploma in Electrical and Computer Engineering from the National Technical University of Athens, where I completed my thesis under the supervision of [Professor Petros Maragos](http://cvsp.cs.ntua.gr/maragos/index.shtm). 
 
 <!-- You can find some information on the projects I worked on as a student in my [Research & Projects](research) page or by reading some of my [publications](publications). -->
@@ -20,7 +20,7 @@ Prior to joining USC, I obtained my Diploma in Electrical and Computer Engineeri
 <!-- ## What I am doing (and have done) -->
 <!-- You can find my CV [here](/resume/NF_cv.pdf) and my one-page resume [here](assets/NF_resume.pdf). -->  
 
-I like to spend my free time either hiking a trail or riding my bike. Whenever I have some more time---or just whenever my travel bug kicks in---I pack a few clothes and go [discover a new city, country, or continent](travel). 
+Outside of work, I spend my time lifting, hiking, riding my bike, or dialing in a good cup of coffee. Whenever I have the chance---or just whenever my travel bug kicks in---I pack a few clothes and go [discover a new city, country, or continent](travel). I also have a soft spot for anything with a bit of adrenaline (former mountain biker, rusty skydiver, occasional racetrack days).
 <!-- I like to spend my free time hiking a trail, riding my bike, or... jumping out of planes. -->
 <!-- If you want some inspiration you can check out my [Traveling](travel) page. -->
 
