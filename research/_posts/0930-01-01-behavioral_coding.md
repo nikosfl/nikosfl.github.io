@@ -24,14 +24,14 @@ Image from <a href="http://dx.doi.org/10.3758/s13428-021-01623-4">Flemotomos et.
 
 A robust system for the task described depends heavily on a speech pipeline which, given the raw audio signal, 
 * extracts the appropriate acoustic features, 
-* detects the voiced regions (voice activity detection), 
-* segments such regions into speaker-homogeneous segments ([speaker change detection](https://nikosfl.github.io/research/speaker_change_detection)), 
-* groups the resulted segments into same-speaker clusters (speaker clustering), 
-* assigns each cluster either to the therapist or the client ([speaker role recognition](https://nikosfl.github.io/research/srr)), 
-* and converts the speech to text ([automatic speech recognition](https://nikosfl.github.io/research/asr_adaptation)).   
+* detects the voiced regions, <!-- (voice activity detection), -->
+* segments such regions into speaker-homogeneous segments, <!-- ([speaker change detection](https://nikosfl.github.io/research/speaker_change_detection)), -->
+* groups the resulted segments into same-speaker clusters, <!-- (speaker clustering), --> 
+* assigns each cluster either to the therapist or the client, <!-- ([speaker role recognition](https://nikosfl.github.io/research/srr)), -->
+* and converts the speech to text.   <!-- ([automatic speech recognition](https://nikosfl.github.io/research/asr_adaptation)). -->  
 
 Such a pipeline is presented and analyzed in [this paper](https://rdcu.be/crPrw).
 
 After the rich transcription of the dialogue between the therapist and the client is generated, natural language processing methods can be applied towards the final behavioral coding. [This paper](/work/papers/2018_IS_CBT_lang_features.pdf) describes the first effort found in the literature for automated CBT evaluation, purely based on linguistic features, while [here](/work/papers/2018_IS_multimodal_MISC.pdf) we introduce a multimodal system applied on MI data. Representations based on contextualized language models (e.g., BERT) can be applied to improve the predictive power of systems used in behavioral coding, as shown in our works [here](https://nikosfl.github.io/work/papers/2021_PLOS_CBT_BERT.pdf), where we introduce a multi-task model augmented with thepary-related metadata, and [here](https://nikosfl.github.io/work/papers/2022_CSL_Psychotherapy_LocalQuality.pdf), where we incorporate a local quality estimator to analyze long therapy sessions.   
 
-<!-- last updated 2025-19-04 -->
+<!-- last updated 2026-17-12 -->

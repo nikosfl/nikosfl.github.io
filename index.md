@@ -6,7 +6,7 @@ use-site-title: true
 ---
 
 <!-- ## Who I am -->
-I am a speech and machine learning researcher. Most recently, I worked at Apple on [automatic speech recognition](https://nikosfl.github.io/research/asr_adaptation), focusing on confidence, personalization, and multi-talker interactions. Right now, I am taking a break, spending quality time with loved ones, traveling, and figuring out what's next. 
+I am a speech and machine learning researcher. Most recently, I worked at Apple on automatic speech recognition, focusing on confidence, [personalization](https://nikosfl.github.io/research/asr_adaptation), and multi-talker interactions. Right now, I am taking a break, spending quality time with loved ones, traveling, and figuring out what's next. 
 
 I obtained my PhD in Electrical Engineering from the University of Southern California, where I was a member of the [Signal Analysis and Interpretation Laboratory](https://sail.usc.edu), supervised by [Professor Shrikanth Narayanan](https://sail.usc.edu/people/shri.php). Among other projects, as a graduate student I worked extensively on [speaker role recognition](https://nikosfl.github.io/research/srr) and on [behavioral coding](https://nikosfl.github.io/research/behavioral_coding) for psychotherapy. 
 Prior to joining USC, I obtained my Diploma in Electrical and Computer Engineering from the National Technical University of Athens, where I completed my thesis under the supervision of [Professor Petros Maragos](http://cvsp.cs.ntua.gr/maragos/index.shtm). 
