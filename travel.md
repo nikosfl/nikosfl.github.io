@@ -56,6 +56,8 @@ Have you ever caught yourself staring at a world map making detailed plans about
 ### By the numbers
 * **UN countries:** 40 / 193
 * **US states:** 47 / 50
-* **Canadian provinces & territories:** 5 / 13
+<!-- * **Canadian provinces & territories:** 5 / 13 -->
+<!-- * ** Nomadmania regions: 158 / 1381 --> 
+<!-- * ** European countries: / 44 -->
 
 <!-- I 've been lucky enough to be given the opportunity to travel to different places of the world and I am always amazed by the unexplored beauties of our planet. But even -->
