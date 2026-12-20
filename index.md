@@ -8,7 +8,8 @@ use-site-title: true
 <!-- ## Who I am -->
 I am a speech and machine learning researcher. Most recently, I worked at Apple on automatic speech recognition, focusing on [confidence](/research/asr_confidence), [personalization](/research/asr_adaptation), and multi-talker interactions. Right now, I am taking a break, spending quality time with loved ones, traveling, and figuring out what's next. 
 
-I obtained my PhD in Electrical Engineering from the University of Southern California, where I was a member of the [Signal Analysis and Interpretation Laboratory](https://sail.usc.edu), supervised by [Professor Shrikanth Narayanan](https://sail.usc.edu/people/shri.php). Among other projects, as a graduate student I worked extensively on [speaker role recognition](/research/srr) and on [behavioral coding](/research/behavioral_coding) for psychotherapy. 
+I obtained my PhD in Electrical Engineering from the University of Southern California, where I was a member of the [Signal Analysis and Interpretation Laboratory](https://sail.usc.edu), supervised by [Professor Shrikanth Narayanan](https://sail.usc.edu/people/shri.php). 
+Among other projects, as a graduate student I worked extensively on [speaker role recognition](/research/srr) and on [behavioral coding for psychotherapy](/research/behavioral_coding). 
 Prior to joining USC, I obtained my Diploma in Electrical and Computer Engineering from the National Technical University of Athens, where I completed my thesis on [distant speech recognition](/research/ac_features) under the supervision of [Professor Petros Maragos](http://cvsp.cs.ntua.gr/maragos/index.shtm). 
 
 <!-- You can find some information on the projects I worked on as a student in my [Research & Projects](research) page or by reading some of my [publications](publications). -->
