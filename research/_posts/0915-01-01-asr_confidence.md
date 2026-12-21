@@ -9,7 +9,7 @@ involved: 2022-2025
 
 Modern automatic speech recognition (ASR) systems can achieve impressive accuracy, yet they remain far from infallible. 
 Background noise, overlapping speech, unfamiliar names, or heavy accents can still cause transcription errors. 
-In real-world applications, however, knowing how much to trust a predicted transcription can be just as important as the transcription itself. 
+In real-world applications, knowing how much to trust a predicted transcription can be just as important as the transcription itself. 
 That is the role of ASR confidence estimation: assigning a calibrated score—at the word, token, or utterance level—that reflects the likelihood that the recognizer got it right.
 
 <p align="center">

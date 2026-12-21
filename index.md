@@ -6,7 +6,7 @@ use-site-title: true
 ---
 
 <!-- ## Who I am -->
-I am a speech and machine learning researcher. Most recently, I worked at Apple on automatic speech recognition, focusing on [confidence](/research/asr_confidence), [personalization](/research/asr_adaptation), and multi-talker interactions. Right now, I am taking a break, spending quality time with loved ones, traveling, and figuring out what's next. 
+I am a speech and machine learning researcher. Most recently, I worked at Apple on automatic speech recognition, focusing on [confidence](/research/asr_confidence), [personalization](/research/asr_adaptation), and multi-talker interactions. I am currently taking some time off, traveling, and spending quality time with loved ones. 
 
 I obtained my PhD in Electrical Engineering from the University of Southern California, where I was a member of the [Signal Analysis and Interpretation Laboratory](https://sail.usc.edu), supervised by [Professor Shrikanth Narayanan](https://sail.usc.edu/people/shri.php). 
 Among other projects, as a graduate student I worked extensively on [speaker role recognition](/research/srr) and on [behavioral coding for psychotherapy](/research/behavioral_coding). 
